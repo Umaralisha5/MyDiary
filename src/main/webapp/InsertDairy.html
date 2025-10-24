@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body><form action="DiaryInsert" method="post">
+<style>
+        body {
+            background-color: #f0f4ff;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            text-align: center;
+            color: #003366;
+            font-size: 28px;
+        }
+        h2 {
+            text-align: center;
+            color: #006699;
+        }
+        table {
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        img {
+            display: block;
+            margin: 10px auto;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+        }
+    </style>
+<table>
+<label for="edate">User Date</label>
+<input typet="text" id="edate"name="edate" placeholder="DD-MM-YYYY"><br><br>
+<label for="eWhappens">what happens</label><br>
+<textarea id="eWhappens"name="eWhappens" rows="6" cols="50" placeholder="Enter what happens today"></textarea><br><br>
+<label for="egood">Good Things:</label><br>
+<textarea id="egood"name="egood" rows="1" cols="50" placeholder="Enter only one most good thing"></textarea><br><br>
+<label for="ebad">Bad Things:</label><br>
+<textarea id="ebad"name="ebad" rows="1" cols="50" placeholder="Enter only one most bad thing"></textarea><br><br>
+</table>
+<input type="submit" value="Submit">
+</form>
+
+
+</body>
+</html>
